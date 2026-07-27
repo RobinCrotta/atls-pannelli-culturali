@@ -1,0 +1,72 @@
+[
+  {
+    "panel_id": "01",
+    "title": "Storia dello Schwingen",
+    "destination_url": "https://esv.ch/downloads/1269534437-Entstehung-des-Schwingens.pdf",
+    "source_organization": "ESV",
+    "access_date": "2026-07-27",
+    "fallback_url": "https://esv.ch/",
+    "verified": true,
+    "notes": "PDF ufficiale ESV, destinazione diretta mantenuta perché non esiste una landing stabile equivalente."
+  },
+  {
+    "panel_id": "02",
+    "title": "Regolamento tecnico",
+    "destination_url": "https://arls.esv.ch/verband/dokumente/",
+    "source_organization": "ESV / ARLS",
+    "access_date": "2026-07-27",
+    "fallback_url": "https://esv.ch/",
+    "verified": true,
+    "notes": "Pagina documenti che elenca il regolamento tecnico vigente."
+  },
+  {
+    "panel_id": "03",
+    "title": "Video ufficiali delle tecniche",
+    "destination_url": "https://nosv.esv.ch/schwingen/videos_zur_technik/",
+    "source_organization": "NOSV / ESV",
+    "access_date": "2026-07-27",
+    "fallback_url": "https://zksv.esv.ch/schwingen/hauptschwuenge/",
+    "verified": true,
+    "notes": "Raccolta ufficiale; revisione tecnica ATLS necessaria per le illustrazioni."
+  },
+  {
+    "panel_id": "04",
+    "title": "Associazioni cantonali ISV",
+    "destination_url": "https://isv.esv.ch/verband/kantonalverbaende/",
+    "source_organization": "ISV",
+    "access_date": "2026-07-27",
+    "fallback_url": "https://esv.ch/",
+    "verified": true,
+    "notes": "Conferma l’appartenenza del Ticino all’ISV."
+  },
+  {
+    "panel_id": "05",
+    "title": "Feste e risultati",
+    "destination_url": "https://esv.ch/",
+    "source_organization": "ESV",
+    "access_date": "2026-07-27",
+    "fallback_url": "https://kilchberger-schwinget.ch/geschichte",
+    "verified": true,
+    "notes": "La pagina calendario ESV può cambiare; verificare destinazione prima della stampa."
+  },
+  {
+    "panel_id": "06",
+    "title": "Tradizione vivente: Schwingen",
+    "destination_url": "https://www.lebendige-traditionen.ch/tradition/de/home/traditionen/schwingen.html",
+    "source_organization": "Ufficio federale della cultura",
+    "access_date": "2026-07-27",
+    "fallback_url": "https://www.bak.admin.ch/de/lebendigetraditionen",
+    "verified": true,
+    "notes": "Scheda istituzionale; versione italiana PDF disponibile."
+  },
+  {
+    "panel_id": "07",
+    "title": "Storia ATLS",
+    "destination_url": "https://www.lottasvizzera.ch/pages/history?lang=it",
+    "source_organization": "ATLS",
+    "access_date": "2026-07-27",
+    "fallback_url": "https://www.lottasvizzera.ch/",
+    "verified": true,
+    "notes": "Aggiornare quando sarà disponibile la pagina dedicata alla palestra di Sigirino."
+  }
+]

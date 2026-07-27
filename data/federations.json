@@ -1,0 +1,28 @@
+[
+  {
+    "acronym": "BKSV",
+    "name": "Federazione bernese",
+    "members": ["Emmental", "Giura bernese", "Mittelland", "Oberargovia", "Oberland", "Seeland"]
+  },
+  {
+    "acronym": "ISV",
+    "name": "Federazione della Svizzera centrale",
+    "members": ["Uri", "Svitto", "Obvaldo e Nidvaldo", "Lucerna", "Zugo", "Ticino"],
+    "highlight": "Ticino"
+  },
+  {
+    "acronym": "NOSV",
+    "name": "Federazione della Svizzera nordorientale",
+    "members": ["Appenzello", "Glarona", "Grigioni", "Sciaffusa", "San Gallo", "Turgovia", "Zurigo"]
+  },
+  {
+    "acronym": "NWSV",
+    "name": "Federazione della Svizzera nordoccidentale",
+    "members": ["Argovia", "Basilea Campagna", "Basilea Città", "Soletta"]
+  },
+  {
+    "acronym": "SWSV",
+    "name": "Federazione della Svizzera sudoccidentale",
+    "members": ["Neuchâtel", "Ginevra", "Vallese", "Vaud", "Friburgo", "Giura"]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "trim_width_mm": 800,
+  "trim_height_mm": 1300,
+  "bleed_mm": 20,
+  "safe_mm": 30,
+  "preview_width_px": 1600,
+  "preview_height_px": 2600,
+  "min_photo_ppi_warning": 150,
+  "output_note": "PDF di prestampa RGB da convertire e verificare presso la tipografia."
+}

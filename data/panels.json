@@ -1,0 +1,312 @@
+[
+  {
+    "id": "01",
+    "slug": "panel-01-history",
+    "title": "Le origini e la storia",
+    "kicker": "Da tradizione alpina a sport nazionale",
+    "intro": "La lotta svizzera non nasce in un solo giorno: cresce per secoli nelle feste, nelle locande e nelle comunità rurali, fino a darsi regole e strutture comuni.",
+    "accent": "ochre",
+    "layout": "timeline",
+    "image": "/images/history/history-edi-ritter.jpg",
+    "image_alt": "Edi Ritter con la bandiera ATLS durante una festa in Ticino.",
+    "image_caption": "La tradizione arriva in Ticino: Edi Ritter con la bandiera ATLS.",
+    "image_credit": "Archivio ATLS · autore e liberatoria da confermare",
+    "graphic": {
+      "type": "timeline",
+      "items": [
+        ["XIII sec.", "Una raffigurazione a Losanna mostra una presa riconoscibile."],
+        ["1805", "L’Alphirtenfest di Unspunnen rilancia gli sport alpestri."],
+        ["XIX sec.", "Ginnasti e feste cittadine diffondono lo Schwingen oltre le Alpi."],
+        ["1895", "Nasce l’Eidgenössischer Schwingerverband (ESV)."],
+        ["Oggi", "Club, federazioni e feste mantengono viva una cultura nazionale."]
+      ]
+    },
+    "sections": [
+      {
+        "title": "Radici senza una data unica",
+        "text": "Le origini precise non sono documentabili. Fonti iconografiche medievali mostrano forme di lotta simili; nei secoli successivi l’Hosenlupf — il combattimento afferrando i pantaloni — diventa parte delle feste alpine e della cultura delle locande. I premi potevano essere stoffa, animali o altri beni utili. Era una pratica legata all’incontro fra comunità, prima ancora che una disciplina con regole uniformi."
+      },
+      {
+        "title": "Unspunnen e la riscoperta",
+        "text": "Nel 1805 la festa dei pastori di Unspunnen riunisce lotta, lancio della pietra e tradizioni popolari. L’iniziativa vuole anche rafforzare un’identità condivisa in una Svizzera attraversata da profondi cambiamenti politici. La nuova festa trasforma usanze regionali in un racconto pubblico del Paese, senza cancellarne le differenze."
+      },
+      {
+        "title": "Verso lo sport moderno",
+        "text": "Nella seconda metà dell’Ottocento feste e società ginniche portano la disciplina nelle città. La fondazione dell’ESV nel 1895 consolida regole, formazione e organizzazione. Club e federazioni rendono confrontabili gli incontri e formano nuove generazioni. Oggi lo Schwingen è considerato uno sport nazionale tradizionale: un patrimonio culturale praticato, non una ricostruzione del passato."
+      }
+    ],
+    "fact": "La fonte ESV evita una «data di nascita»: racconta invece un’evoluzione lunga, con testimonianze e pratiche diverse.",
+    "qr": {
+      "label": "Esplora la storia ESV",
+      "url": "https://esv.ch/downloads/1269534437-Entstehung-des-Schwingens.pdf",
+      "short": "esv.ch · storia"
+    },
+    "sources": ["ESV, Entstehung des Schwingens (2008)", "Unspunnenfest, Geschichte & Bedeutung"]
+  },
+  {
+    "id": "02",
+    "slug": "panel-02-rules",
+    "title": "Come funziona",
+    "kicker": "Regole, punteggi, segatura e abbigliamento",
+    "intro": "Due lottatori, una presa obbligata alle Schwinghosen e un obiettivo chiaro: portare l’avversario con la schiena nella segatura senza perdere il controllo.",
+    "accent": "sage",
+    "layout": "rules",
+    "image": "/images/rules/rules-festival.jpg",
+    "image_alt": "Incontro di lotta svizzera in una festa ATLS.",
+    "image_caption": "Ogni incontro è valutato dai giudici e termina con una stretta di mano.",
+    "image_credit": "Archivio ATLS · autore e liberatorie da confermare",
+    "graphic": {
+      "type": "scores",
+      "items": [
+        ["10.00", "vittoria perfetta"],
+        ["9.75", "vittoria"],
+        ["8.75–9.00", "incontro pari"],
+        ["8.50–8.75", "sconfitta"]
+      ]
+    },
+    "sections": [
+      {
+        "title": "Vincere l’incontro",
+        "text": "La vittoria è valida quando l’intera schiena, oppure metà di entrambe le scapole, tocca simultaneamente la segatura e rimane entro il cerchio. Il 10.00 premia un Plattwurf, una proiezione conclusa in un solo movimento senza Nachdrücken, cioè senza lavoro aggiuntivo a terra. La valutazione considera così sia l’esito sia la qualità dell’azione."
+      },
+      {
+        "title": "Un campo preparato",
+        "text": "Per una festa con corona il cerchio misura 12 metri di diametro. La segatura, setacciata, depolverata e inumidita, deve raggiungere almeno 15 centimetri dopo la rullatura. I rastrellatori mantengono uniforme e sicura la superficie tra gli incontri. Delimitazione, umidità e manutenzione non sono dettagli scenografici: proteggono gli atleti e la regolarità della gara."
+      },
+      {
+        "title": "La presa e la festa",
+        "text": "I contendenti afferrano cinturone e parte posteriore delle robuste Schwinghosen. La durata viene stabilita dalla giuria e varia secondo la festa. Normalmente lo Schlussgang, l’incontro finale, segue cinque turni; all’ESAF ne segue sette. Gli accoppiamenti evolvono con la classifica e il tipo di evento. Sennen e Turnerschwinger si distinguono ancora per l’abbigliamento, ma competono secondo lo stesso regolamento."
+      }
+    ],
+    "fact": "Un cerchio regolamentare da festa con corona richiede circa 23 m³ di segatura sciolta.",
+    "qr": {
+      "label": "Consulta il regolamento",
+      "url": "https://arls.esv.ch/verband/dokumente/",
+      "short": "arls.esv.ch · documenti"
+    },
+    "sources": ["ESV, Technisches Regulativ 2020", "ISV, Benotung", "Tradizioni viventi, Schwingen (2024)"]
+  },
+  {
+    "id": "03",
+    "slug": "panel-03-techniques",
+    "title": "Le prese principali",
+    "kicker": "Cinque Hauptschwünge e una tecnica fondamentale",
+    "intro": "Ogni presa combina equilibrio, tempo e controllo. I nomi tedeschi fanno parte del linguaggio dello sport e descrivono famiglie di movimenti, non ricette da imparare da soli.",
+    "accent": "blue",
+    "layout": "techniques",
+    "image": null,
+    "image_alt": "",
+    "image_caption": "",
+    "image_credit": "",
+    "graphic": {
+      "type": "techniques",
+      "items": [
+        ["Kurz", "Entrata diretta: gamba tra quelle dell’avversario, spinta e rotazione controllata."],
+        ["Übersprung", "Risposta dinamica a un attacco: passo, sollevamento e accompagnamento laterale."],
+        ["Hüfter", "L’anca diventa fulcro per caricare e ruotare l’avversario."],
+        ["Bur", "A terra, leva e pressione coordinata cercano di girare l’avversario sulla schiena."],
+        ["Brienzer", "Azione laterale con presa e lavoro di gamba, eseguita in più varianti."],
+        ["Gammen", "Aggancio di gamba presente nel programma tecnico giovanile; qui mostrato come tecnica aggiuntiva."]
+      ]
+    },
+    "sections": [
+      {
+        "title": "Una grammatica del movimento",
+        "text": "L’ESV presenta cinque Hauptschwünge: Kurz, Übersprung, Hüfter, Bur e Brienzer. Non sono le sole tecniche possibili: il manuale federale dedicato alla varietà tecnica ne documenta oltre 120. Gammen compare nel programma formativo, ma non va confuso con l’elenco ufficiale dei cinque movimenti principali. Ogni nome raccoglie varianti eseguite a destra o a sinistra."
+      },
+      {
+        "title": "Tre principi ricorrenti",
+        "text": "Spostare il baricentro, creare una leva e mantenere la presa. Una buona esecuzione non è soltanto forza: richiede sensibilità, equilibrio e la capacità di accompagnare il movimento fino a una conclusione sicura. Il tempo dell’entrata conta quanto la potenza, perché l’avversario è sempre in movimento e reagisce."
+      },
+      {
+        "title": "Imparare in sicurezza",
+        "text": "Le sequenze di questa bozza sono schematiche. Posizione del corpo, lato di esecuzione e varianti devono essere verificati da un monitore ATLS prima della stampa. Una figura museale deve spiegare il principio senza suggerire un’esecuzione autonoma. Le tecniche devono essere apprese con la supervisione di un monitore qualificato."
+      }
+    ],
+    "fact": "«Oltre 120» indica le tecniche documentate nel manuale ESV, non un numero immutabile di prese giuridicamente codificate.",
+    "qr": {
+      "label": "Guarda le tecniche ufficiali",
+      "url": "https://nosv.esv.ch/schwingen/videos_zur_technik/",
+      "short": "nosv.esv.ch · video"
+    },
+    "sources": ["ZKSV, Hauptschwünge", "ESV, programma tecnico 2024", "NOSV, video tecnici"]
+  },
+  {
+    "id": "04",
+    "slug": "panel-04-federation",
+    "title": "L’organizzazione federativa",
+    "kicker": "Una rete nazionale, cinque federazioni regionali",
+    "intro": "La struttura territoriale rende possibili calendari, selezioni e feste: dall’ESV ai cinque Teilverbände, fino alle associazioni e ai club.",
+    "accent": "slate",
+    "layout": "federation",
+    "image": "/maps/switzerland-federations-labelled.svg",
+    "image_alt": "Schema vettoriale delle cinque federazioni regionali della lotta svizzera.",
+    "image_caption": "Schema territoriale di orientamento, non cartografia amministrativa.",
+    "image_credit": "Elaborazione originale ATLS su statuti ESV 2024 · confini schematici",
+    "graphic": {
+      "type": "hierarchy",
+      "items": [
+        ["ESV", "federazione nazionale"],
+        ["5 Teilverbände", "federazioni regionali"],
+        ["Associazioni", "cantonali o Gau"],
+        ["Club e sezioni", "allenamento e attività locale"],
+        ["Atleti", "giovani e attivi"]
+      ]
+    },
+    "sections": [
+      {
+        "title": "Cinque territori",
+        "text": "Gli statuti ESV riconoscono BKSV, ISV, NOSV, NWSV e SWSV. Sono i membri territoriali della federazione nazionale e rappresentano le rispettive associazioni cantonali o sottoregionali. Questa architettura coordina regolamenti, assicurazioni, formazione, calendario e selezioni senza sostituire il lavoro quotidiano dei club."
+      },
+      {
+        "title": "Il Ticino nella Svizzera centrale",
+        "text": "ATLS appartiene all’Innerschweizerischer Schwingerverband (ISV), insieme a Uri, Svitto, Obvaldo e Nidvaldo, Lucerna e Zugo. È un’appartenenza sportiva e federativa, non una classificazione linguistica. Il Ticino porta quindi la Svizzera italiana dentro una rete storicamente legata alla Svizzera centrale."
+      },
+      {
+        "title": "Partecipare fuori regione",
+        "text": "Un lottatore gareggia soprattutto nel proprio territorio, ma inviti, contingenti e direttive specifiche consentono incontri tra regioni. Le feste di montagna hanno composizioni proprie; le feste federali riuniscono atleti di tutta la Svizzera. Quote e autorizzazioni proteggono l’equilibrio sportivo e danno significato alle selezioni. Per questo non esiste una formula unica valida per ogni evento."
+      }
+    ],
+    "fact": "Le sei feste di montagna con corona riconosciute dagli statuti sono Brünig, Rigi, Stoos, Schwarzsee, Weissenstein e Schwägalp.",
+    "qr": {
+      "label": "Scopri le associazioni ISV",
+      "url": "https://isv.esv.ch/verband/kantonalverbaende/",
+      "short": "isv.esv.ch · associazioni"
+    },
+    "sources": ["ESV, Statuti 2024", "ISV, Kantonalverbände", "ATLS, sito ufficiale"]
+  },
+  {
+    "id": "05",
+    "slug": "panel-05-festivals",
+    "title": "Le feste di lotta svizzera",
+    "kicker": "Dalla festa locale ai grandi appuntamenti federali",
+    "intro": "Una stagione è fatta di livelli diversi: occasioni formative, feste regionali, competizioni con corona e rarissimi eventi di portata nazionale.",
+    "accent": "rust",
+    "layout": "festivals",
+    "image": "/images/festivals/festival-biasca.jpg",
+    "image_alt": "Festa cantonale ticinese di lotta svizzera a Biasca.",
+    "image_caption": "Una festa ATLS: segatura, pubblico e incontri riuniscono la comunità.",
+    "image_credit": "Archivio ATLS · autore e liberatorie da confermare",
+    "graphic": {
+      "type": "pyramid",
+      "items": [
+        ["ESAF", "ogni 3 anni · Schwingerkönig"],
+        ["Unspunnen · Kilchberger", "grandi feste a cadenza pluriennale"],
+        ["Federative · cantonali · montagna", "feste con corona"],
+        ["Sezionali · Rangschwinget · indoor", "sviluppo e competizione"],
+        ["Giovani", "formazione e appuntamenti dedicati"]
+      ]
+    },
+    "sections": [
+      {
+        "title": "Con corona e senza corona",
+        "text": "ESAF, feste federative regionali, cantonali e sei feste di montagna assegnano corone secondo regole e quote. Rangschwinget, feste primaverili o autunnali e molte competizioni indoor sono invece senza corona. Una corona segnala una prestazione di rilievo, ma non tutte le feste seguono lo stesso percorso. Le categorie dipendono dagli statuti e dall’autorizzazione ESV."
+      },
+      {
+        "title": "Tre nomi da ricordare",
+        "text": "L’Eidgenössisches Schwing- und Älplerfest (ESAF) si svolge ordinariamente ogni tre anni e assegna il titolo di Schwingerkönig. Il Kilchberger è una prestigiosa festa su invito, in genere ogni sei anni. Unspunnen unisce storia, sport alpestri e cultura della festa popolare. La loro rarità contribuisce al prestigio e concentra l’attenzione nazionale."
+      },
+      {
+        "title": "Dai giovani agli attivi",
+        "text": "I giovani hanno appuntamenti e criteri propri, aggiornati per ogni edizione. Negli attivi, accoppiamenti e classifica costruiscono il percorso verso lo Schlussgang. La festa è anche incontro popolare, premiazione e lavoro di molti volontari. Quote e qualificazioni cambiano con il tipo di festa: nessuna piramide sostituisce il regolamento del singolo evento."
+      }
+    ],
+    "fact": "Il Kilchberger 2026 annuncia 60 invitati: il pubblico non acquista liberamente un posto da atleta né un biglietto ordinario.",
+    "qr": {
+      "label": "Consulta il mondo ESV",
+      "url": "https://esv.ch/",
+      "short": "esv.ch"
+    },
+    "sources": ["ESV, Statuti 2024", "Kilchberger Schwinget, Geschichte", "Unspunnenfest, manifestazioni"]
+  },
+  {
+    "id": "06",
+    "slug": "panel-06-values",
+    "title": "Valori, etica e tradizioni",
+    "kicker": "La forza si misura anche dopo l’incontro",
+    "intro": "Competere con determinazione e restare parte della stessa comunità: gesti, regole e consuetudini trasformano un incontro in una cultura condivisa.",
+    "accent": "rose",
+    "layout": "values",
+    "image": "/images/values/values-group.jpg",
+    "image_alt": "Giovani e adulti ATLS riuniti durante una festa.",
+    "image_caption": "La comunità ATLS riunisce generazioni e ruoli diversi.",
+    "image_credit": "Archivio ATLS · autore e liberatorie da confermare",
+    "graphic": {
+      "type": "values",
+      "items": [
+        ["Rispetto", "avversario, giudici, pubblico"],
+        ["Lealtà", "regole e responsabilità"],
+        ["Amicizia", "cameratismo oltre il risultato"],
+        ["Modestia", "il gesto conta più dell’enfasi"],
+        ["Comunità", "volontari e generazioni"]
+      ]
+    },
+    "sections": [
+      {
+        "title": "Un codice condiviso",
+        "text": "Gli statuti ESV richiamano uno sport sano, rispettoso e leale; il codice etico federale mette al centro eccellenza, amicizia e rispetto. Sono principi concreti: riguardano il comportamento degli atleti e anche quello di dirigenti, giudici e organizzatori. Trasparenza, responsabilità e correttezza danno credibilità al risultato."
+      },
+      {
+        "title": "Gesti che parlano",
+        "text": "I lottatori si stringono la mano prima e dopo l’incontro. Il vincitore pulisce la segatura dalla schiena dello sconfitto: un gesto semplice, diventato il simbolo più riconoscibile del rispetto reciproco. La competizione finisce, la relazione continua: avversari sul campo e compagni nella stessa comunità sportiva."
+      },
+      {
+        "title": "Il Gabentempel",
+        "text": "Nelle feste il tavolo dei premi può riunire animali, oggetti e altri doni. Valore e modalità di scelta variano da evento a evento. Il Gabentempel collega riconoscimento sportivo, economia locale e generosità. Sponsor e volontari rendono possibile la festa, ma il ringraziamento personale non è stato verificato come regola generale."
+      }
+    ],
+    "quote": "«Sul campo si compete con determinazione; fuori ci si sostiene con rispetto e amicizia.» — testo redazionale ATLS",
+    "fact": "Pulire la segatura dalla schiena dell’avversario sconfitto è documentato come obbligo del vincitore.",
+    "qr": {
+      "label": "Approfondisci la tradizione",
+      "url": "https://www.lebendige-traditionen.ch/tradition/de/home/traditionen/schwingen.html",
+      "short": "lebendige-traditionen.ch"
+    },
+    "sources": ["ESV, Statuti 2024 e Carta etica", "Ufficio federale della cultura, Schwingen (2024)"]
+  },
+  {
+    "id": "07",
+    "slug": "panel-07-ticino",
+    "title": "La lotta svizzera in Ticino",
+    "kicker": "Una storia giovane, radicata e aperta",
+    "intro": "Dalle dimostrazioni di Tenero alla nuova palestra: ATLS costruisce un ponte tra la tradizione nazionale e la Svizzera italiana.",
+    "accent": "ticino",
+    "layout": "ticino",
+    "image": "/images/ticino/ticino-biasca-2025.jpg",
+    "image_alt": "Lottatori e pubblico al secondo cantonale ticinese di Biasca nel 2025.",
+    "image_caption": "2° Tessiner Kantonalschwingfest, Biasca, 20 settembre 2025.",
+    "image_credit": "Archivio ATLS · autore e liberatorie da confermare",
+    "graphic": {
+      "type": "timeline",
+      "items": [
+        ["2009–11", "Edi Ritter e lo Schwingklub Erstfeld propongono dimostrazioni a Tenero."],
+        ["13.08.2012", "Assemblea costitutiva ATLS a Camorino."],
+        ["02.02.2019", "ATLS entra nell’ISV e quindi nell’ESV."],
+        ["17.09.2022", "1° cantonale ticinese a Cadenazzo."],
+        ["20.09.2025", "2° cantonale a Biasca: 206 lottatori e 4’990 spettatori."],
+        ["Prossimo", "Nuova palestra di Sigirino · dati di apertura da confermare."]
+      ]
+    },
+    "sections": [
+      {
+        "title": "Dalle prove all’associazione",
+        "text": "Tra il 2009 e il 2011 Edi Ritter e lo Schwingklub Erstfeld portano lo Schwingen a Sportissima, al Centro sportivo di Tenero. Nel 2012 quattro giovani ticinesi sono assicurati e il 13 agosto nasce formalmente ATLS, con Ritter primo presidente. L’associazione trasforma dimostrazioni episodiche in allenamento, formazione e presenza organizzata."
+      },
+      {
+        "title": "Entrare nella famiglia federale",
+        "text": "Nel 2019 ATLS viene ammessa nell’ISV, la federazione della Svizzera centrale, e nell’ESV. L’affiliazione inserisce atleti e organizzatori ticinesi nel sistema nazionale. Il 2022 porta il primo cantonale ticinese a Cadenazzo, vinto da Sven Schurtenberger."
+      },
+      {
+        "title": "Biasca e il futuro",
+        "text": "Nel 2025 Biasca ospita il secondo cantonale: 206 lottatori, 4’990 spettatori, 29 corone e vittoria di Joel Wicki con 59.25 punti. È una dimostrazione della capacità organizzativa raggiunta in poco più di un decennio. La palestra di Sigirino apre una nuova fase per allenamenti, giovani, scuole ed eventi; denominazione, inaugurazione e dati tecnici devono essere confermati dal comitato ATLS."
+      }
+    ],
+    "fact": "Nel 2025 la festa di Biasca ha riunito 206 lottatori e quasi cinquemila spettatori.",
+    "qr": {
+      "label": "Scopri la storia ATLS",
+      "url": "https://www.lottasvizzera.ch/pages/history?lang=it",
+      "short": "lottasvizzera.ch · storia"
+    },
+    "sources": ["ATLS, Storia", "ISV, associazioni cantonali", "ISV, classifica Biasca 2025"]
+  }
+]

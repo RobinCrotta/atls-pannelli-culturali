@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+  <title id="title">Schema delle cinque federazioni regionali ESV</title>
+  <desc id="desc">Schema territoriale non cartografico con Ticino evidenziato nella federazione della Svizzera centrale.</desc>
+  <defs>
+    <pattern id="ticino" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="12" height="12" fill="#7c2830"/>
+      <rect width="4" height="12" fill="#f4ead8"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="650" rx="20" fill="#e9e2d4"/>
+  <g stroke="#f7f2e8" stroke-width="12" stroke-linejoin="round">
+    <path d="M78 260 145 180 270 130 388 162 450 252 412 357 312 420 178 390 95 330Z" fill="#b47d2d"/>
+    <path d="M386 165 510 105 612 137 648 240 582 338 460 292Z" fill="#667b62"/>
+    <path d="M607 138 740 92 878 164 930 273 855 350 710 314 646 238Z" fill="#536f7d"/>
+    <path d="M312 420 415 350 552 368 614 470 525 548 388 528 292 470Z" fill="#59636a"/>
+    <path d="M585 340 710 312 853 352 816 458 704 505 613 470 548 370Z" fill="#9a4c32"/>
+    <path d="M486 520 540 470 598 512 584 612 522 625 474 580Z" fill="url(#ticino)" stroke="#711f25" stroke-width="10"/>
+  </g>
+  <g fill="#fff" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="245" y="278" font-size="48" font-weight="700">BKSV</text>
+    <text x="528" y="236" font-size="48" font-weight="700">ISV</text>
+    <text x="785" y="232" font-size="48" font-weight="700">NOSV</text>
+    <text x="445" y="460" font-size="42" font-weight="700">NWSV</text>
+    <text x="705" y="425" font-size="42" font-weight="700">SWSV</text>
+    <text x="535" y="570" font-size="26" font-weight="700">TI · ISV</text>
+  </g>
+  <g fill="#202523" font-family="Arial, sans-serif">
+    <text x="60" y="60" font-size="24" font-weight="700">Schema territoriale di orientamento</text>
+    <text x="60" y="90" font-size="18">Le forme non rappresentano confini amministrativi precisi.</text>
+    <g transform="translate(695 530)">
+      <rect width="250" height="86" rx="8" fill="#f7f2e8"/>
+      <rect x="16" y="18" width="38" height="38" fill="url(#ticino)"/>
+      <text x="68" y="45" font-size="18" font-weight="700">Ticino: membro ISV</text>
+      <text x="16" y="72" font-size="14">Fonte: Statuti ESV 2024</text>
+    </g>
+  </g>
+</svg>
