@@ -1,0 +1,52 @@
+@page {
+  size: 840mm 1340mm;
+  margin: 0;
+}
+
+@media print {
+  :root {
+    --panel-width: 800mm;
+    --panel-height: 1300mm;
+    --bleed: 20mm;
+  }
+
+  html,
+  body {
+    width: 840mm;
+    height: 1340mm;
+    background: var(--warm-white);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .panel-page {
+    min-width: 0;
+    min-height: 0;
+    width: 840mm;
+    height: 1340mm;
+    padding: 20mm;
+    background: var(--warm-white);
+  }
+
+  .panel-page #panel-root {
+    margin: 0;
+  }
+
+  .panel {
+    box-shadow: none;
+  }
+}
+
+.print-mode {
+  min-width: 840mm;
+  min-height: 1340mm;
+  width: 840mm;
+  height: 1340mm;
+  padding: 20mm;
+  background: var(--warm-white);
+}
+
+.print-mode .panel-stage {
+  --panel-width: 800mm;
+  --panel-height: 1300mm;
+}

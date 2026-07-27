@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Confronto delle sette prime bozze dei pannelli culturali ATLS." />
+    <title>ATLS · Sette pannelli culturali</title>
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/panels.css" />
+  </head>
+  <body class="overview-page">
+    <header class="overview-header">
+      <p class="eyebrow">Associazione Ticinese Lotta Svizzera · Sigirino</p>
+      <h1>La lotta svizzera, raccontata in sette pannelli</h1>
+      <p>Prime bozze editoriali in scala. Apri un pannello per ispezionarlo, ingrandirlo o prepararlo all’esportazione.</p>
+      <nav aria-label="Modalità">
+        <button type="button" data-zoom="compact">Confronto</button>
+        <button type="button" data-zoom="large">Dettaglio</button>
+      </nav>
+    </header>
+    <main id="overview" class="overview-grid" aria-live="polite"></main>
+    <footer class="overview-footer">
+      <strong>Bozza di revisione</strong> · Contenuti, fotografie e dati interni da approvare prima della stampa.
+    </footer>
+    <script type="module" src="./scripts/app.js"></script>
+  </body>
+</html>

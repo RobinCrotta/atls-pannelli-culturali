@@ -1,0 +1,31 @@
+:root {
+  --warm-white: #f7f2e8;
+  --paper: #efe5d3;
+  --paper-deep: #dfcfb6;
+  --burgundy: #711f25;
+  --burgundy-dark: #4a1418;
+  --anthracite: #202523;
+  --stone: #6e7069;
+  --line: rgba(32, 37, 35, 0.18);
+  --ochre: #b47d2d;
+  --sage: #667b62;
+  --blue: #536f7d;
+  --slate: #59636a;
+  --rust: #9a4c32;
+  --rose: #8b4d55;
+  --ticino: #8a242b;
+  --panel-width: 800px;
+  --panel-height: 1300px;
+  --bleed: 20px;
+  --safe: 46px;
+  --font-sans: "Inter", "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+}
+
+[data-accent="ochre"] { --accent: var(--ochre); }
+[data-accent="sage"] { --accent: var(--sage); }
+[data-accent="blue"] { --accent: var(--blue); }
+[data-accent="slate"] { --accent: var(--slate); }
+[data-accent="rust"] { --accent: var(--rust); }
+[data-accent="rose"] { --accent: var(--rose); }
+[data-accent="ticino"] { --accent: var(--ticino); }
