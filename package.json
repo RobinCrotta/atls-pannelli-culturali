@@ -6,7 +6,7 @@
   "description": "Sette pannelli culturali ATLS in HTML, SVG, PNG e PDF",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
+    "build": "vite build && node scripts/prepare-hosting.js",
     "sync:content": "node scripts/sync-content.js",
     "generate:qr": "node scripts/generate-qr.js",
     "validate:data": "node scripts/validate-data.js",
