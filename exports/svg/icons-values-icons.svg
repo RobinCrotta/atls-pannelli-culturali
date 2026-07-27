@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" role="img" aria-label="Pittogrammi originali per rispetto, lealtà, amicizia, modestia e comunità">
+  <g fill="none" stroke="#711f25" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(30 20)"><path d="M20 70 60 110 130 35"/><circle cx="75" cy="75" r="65"/></g>
+    <g transform="translate(210 20)"><path d="M20 80c30-55 75-55 105 0-30 55-75 55-105 0Z"/><circle cx="73" cy="80" r="18"/></g>
+    <g transform="translate(390 20)"><path d="M15 100c25-35 45-45 70-16 25-29 48-19 70 16"/><path d="M85 84V35"/></g>
+    <g transform="translate(570 20)"><path d="M25 35h120M45 35v105m80-105v105M20 140h130"/></g>
+    <g transform="translate(750 20)"><circle cx="75" cy="38" r="25"/><circle cx="30" cy="78" r="21"/><circle cx="120" cy="78" r="21"/><path d="M25 145c5-45 35-65 50-65s45 20 50 65M0 145c3-30 20-48 42-52m108 52c-3-30-20-48-42-52"/></g>
+  </g>
+</svg>

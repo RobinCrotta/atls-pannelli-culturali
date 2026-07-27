@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="title">
+  <title id="title">Cinque federazioni regionali ESV, schema non cartografico</title>
+  <rect width="1000" height="650" rx="20" fill="#f7f2e8"/>
+  <g stroke="#f7f2e8" stroke-width="12" stroke-linejoin="round">
+    <path d="M78 260 145 180 270 130 388 162 450 252 412 357 312 420 178 390 95 330Z" fill="#b47d2d"/>
+    <path d="M386 165 510 105 612 137 648 240 582 338 460 292Z" fill="#667b62"/>
+    <path d="M607 138 740 92 878 164 930 273 855 350 710 314 646 238Z" fill="#536f7d"/>
+    <path d="M312 420 415 350 552 368 614 470 525 548 388 528 292 470Z" fill="#59636a"/>
+    <path d="M585 340 710 312 853 352 816 458 704 505 613 470 548 370Z" fill="#9a4c32"/>
+    <path d="M486 520 540 470 598 512 584 612 522 625 474 580Z" fill="#711f25"/>
+  </g>
+</svg>

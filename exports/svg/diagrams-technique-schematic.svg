@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img" aria-labelledby="title desc">
+  <title id="title">Sequenza tecnica schematica</title>
+  <desc id="desc">Tre fasi astratte: presa, spostamento del baricentro e accompagnamento. Da validare con un monitore ATLS.</desc>
+  <rect width="1000" height="400" fill="#f7f2e8"/>
+  <g fill="none" stroke="#536f7d" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(80 35)"><circle cx="90" cy="55" r="32"/><circle cx="170" cy="55" r="32"/><path d="M90 95v115m80-115v115M90 130l80 35m0-35-80 35M90 210l-45 105m45-105 45 105m35-105-35 105m35-105 45 105"/></g>
+    <g transform="translate(380 35) rotate(-8 150 160)"><circle cx="90" cy="55" r="32"/><circle cx="180" cy="70" r="32"/><path d="M90 95v115m90-100-35 110M90 130l72 35m18-15-85 25M90 210l-45 105m45-105 45 105m10-95-20 100m20-100 75 75"/></g>
+    <g transform="translate(690 45)"><circle cx="105" cy="65" r="32"/><circle cx="190" cy="205" r="32"/><path d="M105 105l35 110m50 30-105 20M105 135l85 85m-50-5 70 65M140 215l-65 90m65-90 60 80m-10-50-55 85m55-85 80 25"/></g>
+  </g>
+  <g fill="#202523" font-family="Arial, sans-serif" font-size="22" font-weight="700">
+    <text x="115" y="380">1 · Presa</text><text x="420" y="380">2 · Baricentro</text><text x="755" y="380">3 · Controllo</text>
+  </g>
+</svg>
